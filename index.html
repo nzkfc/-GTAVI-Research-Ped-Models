@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTA 6 Ped Models</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GTA 6 Ped Models</h1>
+    <nav id="gender" aria-label="Gender">
+      <button data-gender="" class="on">All</button>
+      <button data-gender="male">Male</button>
+      <button data-gender="female">Female</button>
+      <button data-gender="misc">Misc</button>
+    </nav>
+    <input id="search" type="search" placeholder="Search names and tags, e.g. tourist, police, cs_" autocomplete="off">
+    <select id="group" aria-label="Category">
+      <option value="">All categories</option>
+    </select>
+    <label><input id="mature" type="checkbox"> Show mature</label>
+    <span id="count"></span>
+  </header>
+  <main>
+    <details open>
+      <summary>Tags</summary>
+      <div id="tags"></div>
+    </details>
+    <div id="list"></div>
+    <p id="empty" hidden>No peds match. Try fewer words or tags.</p>
+  </main>
+  <footer>Unofficial community reference. Not affiliated with Rockstar Games or ZexM.</footer>
+
+  <dialog id="viewer">
+    <button id="close" aria-label="Close">&times;</button>
+    <button id="previous" aria-label="Previous ped">&lsaquo;</button>
+    <figure>
+      <img id="large" alt="">
+      <figcaption>
+        <strong id="name"></strong>
+        <span id="label"></span>
+        <button id="copy" class="copy">Copy ped model name</button>
+        <div id="chips"></div>
+      </figcaption>
+    </figure>
+    <button id="next" aria-label="Next ped">&rsaquo;</button>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
